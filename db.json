@@ -1,0 +1,40 @@
+{
+  "clientes": [
+    {
+      "nombre": "Juan Actualizar",
+      "empresa": "Emtel",
+      "email": "juan@emtel.com",
+      "telefono": "1102013313",
+      "notas": "Esto es una prueba",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "nombre": "Karen",
+      "telefono": 1238198313,
+      "email": "karen@sena.com",
+      "empresa": "SENA"
+    },
+    {
+      "id": "3",
+      "nombre": "Josue",
+      "telefono": 341983913,
+      "email": "josue@sena.com",
+      "empresa": "SENA"
+    },
+    {
+      "id": "4",
+      "nombre": "Miguel",
+      "telefono": 319381983,
+      "email": "miguel@sena.com",
+      "empresa": "SENA"
+    },
+    {
+      "id": "5",
+      "nombre": "Pedro",
+      "telefono": 1398198938,
+      "email": "pedro@sena.com",
+      "empresa": "SENA"
+    }
+  ]
+}
